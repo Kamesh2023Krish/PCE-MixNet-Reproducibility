@@ -82,6 +82,14 @@ A non-empty output directory is refused to preserve existing evidence. No comman
 
 Outputs are ignored by Git. Review dataset rights, confidentiality and provenance before sharing any row-level predictions or fitted artifacts. The provided script performs retrospective research modeling only; it is not a clinical diagnostic tool.
 
+
+## License
+
+The author-owned software in this repository is released under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Third-party software and datasets remain subject to their respective licensing terms.
+
 ## Citation and release
 
-Add a real Zenodo version DOI only after uploading, reviewing and publishing the archive with author/institutional approval. Cite the reconstruction as such and identify the recovered notebook separately. The authors must select an appropriate license; this draft grants none and does not imply authorization to publish third-party data or software.
+Researchers using these reproducibility materials are requested to cite the associated PCE-MixNet manuscript and the corresponding versioned Zenodo software record when available.
+
