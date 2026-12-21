@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "test_fraction": 0.2,
+  "validation_fraction_of_remainder": 0.2,
+  "cv_folds": 5,
+  "cap_percentiles": [1, 99],
+  "polynomial_degree": 2,
+  "adasyn_neighbors": 5,
+  "mixup_alpha": 0.2,
+  "augmented_training_target": 2500,
+  "mixup_classifier_label_rule": "threshold_at_0.5",
+  "encoder_hidden": 64,
+  "embedding_dim": 32,
+  "encoder_epochs": 10,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "temperature": 0.5,
+  "noise_std": 0.01,
+  "pca_variance": 0.95,
+  "scale_pos_weight": 3,
+  "threshold": 0.5,
+  "selection_metric": "accuracy",
+  "grids": {
+    "Random Forest": {"n_estimators": [100, 200]},
+    "XGBoost": {"n_estimators": [100, 200], "learning_rate": [0.01, 0.1]},
+    "LightGBM": {"n_estimators": [100, 200], "learning_rate": [0.01, 0.1]},
+    "KNN": {"n_neighbors": [3, 5, 7]},
+    "MLP": {"hidden_layer_sizes": [[64, 32], [128, 64]], "alpha": [0.001, 0.01], "max_iter": [300]}
+  }
+}
