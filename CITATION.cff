@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the software record and associated manuscript."
+title: "PCE-MixNet: Original Research Source Notebooks"
+type: software
+authors:
+  - given-names: "G"
+    family-names: "Kameshwaran"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Kamesh2023Krish/PCE-MixNet-Reproducibility"
+abstract: "Source-only archival copies of the recovered original augmentation and contrastive ensemble notebooks. Historical replay is diagnostic and not a validation of manuscript performance."
+keywords:
+  - Diabetes prediction
+  - Ensemble learning
+  - Contrastive learning
+  - Research reproducibility
