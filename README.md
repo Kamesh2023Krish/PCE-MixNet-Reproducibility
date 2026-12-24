@@ -1,10 +1,12 @@
-# PCE-MixNet: Original research source notebooks
+# PCE-MixNet: Research source notebooks and supplementary experimental evidence
+
+**Release version:** 1.1.0
 
 **Manuscript:** PCE-MixNet: A Probabilistic Contrastive Ensemble Framework for Enhanced Diabetes Prediction  
 **Manuscript authors:** Kameshwaran G and Krishnamoorthy A  
 **Software author:** Kameshwaran G
 
-This source archive is prepared for the manuscript's code-availability deposit. It contains the two recovered original notebooks with every source cell preserved in its original order. Saved notebook outputs have been removed. No reconstructed algorithm, replacement model, raw dataset or augmented dataset is included.
+This release preserves the two recovered original notebooks from version 1.0.0 with every source cell in its original order. Saved outputs were removed from those notebooks. It also includes a separate supplementary archive containing the additional controlled component-ablation and nested configuration-selection analysis notebooks, aggregate fold-level records, statistical calculations, and provenance. No raw dataset, augmented dataset, or patient-level predictions are included.
 
 **Research status:** The original augmentation source was replayed and regenerated the archived augmented CSV with an exact SHA-256 match. The classification replay completed, but did not reproduce the manuscript's reported metrics. Feature-label misalignment and train/test duplication in the historical protocol prevent interpretation as independently validated performance. Read [SOURCE_PROVENANCE.md](SOURCE_PROVENANCE.md) before using the notebooks.
 
@@ -14,6 +16,7 @@ This source archive is prepared for the manuscript's code-availability deposit. 
 | --- | --- |
 | [PCE_MixNet_Augmentation.ipynb](PCE_MixNet_Augmentation.ipynb) | Original preprocessing, ADASYN, row duplication and polynomial expansion |
 | [PCE_MixNet_Classification.ipynb](PCE_MixNet_Classification.ipynb) | Original contrastive encoder, classifiers, grid search, voting and exploratory analyses |
+| [PCE_MixNet_Final_Supplementary_Evidence.zip](PCE_MixNet_Final_Supplementary_Evidence.zip) | Additional analysis source notebooks, aggregate fold-level evidence, paired statistical calculations and provenance |
 | [requirements.txt](requirements.txt) | Third-party dependency names; historical versions are unknown |
 | [DATA_AVAILABILITY.md](DATA_AVAILABILITY.md) | Dataset access, schema and replay hashes |
 | [SOURCE_PROVENANCE.md](SOURCE_PROVENANCE.md) | Source identity, replay evidence and limitations |
@@ -55,6 +58,16 @@ These instructions enable inspection of the original workflow. They are not a pr
 5. Open `PCE_MixNet_Classification.ipynb`. If Colab opens another runtime, install the dependencies there and privately transfer the generated CSV to `/content/diabetes_augmented_full_pipeline.csv`.
 6. Run the **first notebook cell** (zero-based index 0). It trains and evaluates the historical models on the augmented table.
 7. Later cells contain original exploratory cross-validation, plots and explainability work. Some depend on prior notebook state, retrain the encoder or use version-specific APIs. Full sequential execution has not been established. Inspect individually.
+
+## Supplementary experimental evidence
+
+Version 1.1.0 adds the supplementary archive without changing the original research notebooks. Download and extract the supplementary ZIP into a separate directory; read its README and verify its internal SHA-256 checksums.
+
+- `additional_source/`: the controlled component-ablation and nested configuration-selection analysis notebooks, with their original supplementary filenames retained.
+- `additional_statistical_validation/`: aggregate fold-level records, analysis scripts, descriptive summaries, paired contrasts, uncertainty intervals and multiplicity adjustments.
+- `historical_fold_statistics/`: aggregate scores recovered from saved historical notebook output and conditional statistical recalculations.
+
+These additional analyses are separate from the original historical classification evaluation. They do not reproduce or establish the independence of the previously reported classification metrics. Exact source-to-run provenance and original fold membership are not independently certified. Consult the supplementary README for calculation instructions and limitations.
 
 ## Integrity check
 
